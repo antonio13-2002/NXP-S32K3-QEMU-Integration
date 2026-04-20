@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # NXP-S32K3-QEMU-Integration
 =======
 # `S32K3X8EVB on QEMU`
@@ -67,5 +66,3 @@ Finally, you can now start the Demo project of FreeRTOS, which uses the NXP S32K
     - In the second terminal, run `make gdb-start`.
     
     Using the gdb interface execute: `target remote localhost:1234`.
-
->>>>>>> 1598631 (Complete demo commit)
